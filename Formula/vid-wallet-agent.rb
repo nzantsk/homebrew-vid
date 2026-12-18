@@ -1,28 +1,28 @@
 class VidWalletAgent < Formula
   desc "Pair a coding agent with a Virtual ID wallet"
   homepage "https://github.com/nzantsk/homebrew-vid"
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     depends_on macos: :sonoma
     on_arm do
-      url "https://github.com/nzantsk/homebrew-vid/releases/download/v0.1.0/vid-wallet-agent-macos-arm64.tar.gz"
-      sha256 "d71225c2f50c55cd98d2e75c0e40105f4b011d0dc4b4877d4e1ca70ad2f8991b"
+      url "https://github.com/nzantsk/homebrew-vid/releases/download/v0.2.0/vid-wallet-agent-macos-arm64.tar.gz"
+      sha256 "1ff0793505a57db894357771718c1e0561bde08cd67e3fac3107b11725bc7de0"
     end
     on_intel do
-      url "https://github.com/nzantsk/homebrew-vid/releases/download/v0.1.0/vid-wallet-agent-macos-x86_64.tar.gz"
-      sha256 "06fb67af4929c61795ddae6e1bb7b514a1c5ac3f2f53b83db7301947f9829d48"
+      url "https://github.com/nzantsk/homebrew-vid/releases/download/v0.2.0/vid-wallet-agent-macos-x86_64.tar.gz"
+      sha256 "78d64342075a2006c2dafeb9564e4edea4a52b64162598f34dcf953506bfbfa8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nzantsk/homebrew-vid/releases/download/v0.1.0/vid-wallet-agent-linux-arm64.tar.gz"
-      sha256 "5ab29e2bc9bda4f49346584a80738707b8c1d80191ec336107d9a666ae3ba159"
+      url "https://github.com/nzantsk/homebrew-vid/releases/download/v0.2.0/vid-wallet-agent-linux-arm64.tar.gz"
+      sha256 "2d671dfc24a7b5c7b12759663ff15fb42054526384ae6cd84bef64acade1f9e9"
     end
     on_intel do
-      url "https://github.com/nzantsk/homebrew-vid/releases/download/v0.1.0/vid-wallet-agent-linux-x86_64.tar.gz"
-      sha256 "b1a7f8edb21c22f7f759f7f75dc05dec654625b1942272a435cef60c7866ef58"
+      url "https://github.com/nzantsk/homebrew-vid/releases/download/v0.2.0/vid-wallet-agent-linux-x86_64.tar.gz"
+      sha256 "cea306419ec853a31bebd3c92ce87b880721107daa66a8adf5b4114c7cb0a565"
     end
   end
 
